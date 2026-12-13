@@ -3,3 +3,6 @@ Parameters = "0.12.3-0.12"
 
 ["2.1-2"]
 Literate = "2.21.0-2"
+
+["2.7-2"]
+Serialization = "1.11.0-1"

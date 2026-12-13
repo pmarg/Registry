@@ -29,3 +29,6 @@ CategoricalArrays = "324d7699-5711-5eae-9e2f-1d82baa6b597"
 
 ["2.1-2"]
 Literate = "98b081ad-f1c9-55d3-8b20-4c87d4299306"
+
+["2.7-2"]
+Serialization = "9e88b42a-f829-5b0c-bbe9-9e923198166b"
